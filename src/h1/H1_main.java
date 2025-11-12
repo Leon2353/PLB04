@@ -42,7 +42,7 @@ public class H1_main {
 		
 		}
 		
-		System.out.print("Parkzone: " + zone + ", Kosten: " + price + " Euro.");
+		//System.out.print("Parkzone: " + zone + ", Kosten: " + price + " Euro.");
 		
 	}
 

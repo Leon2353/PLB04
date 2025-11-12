@@ -16,8 +16,8 @@ public class H3_main {
 		//Double
 		fahrenheitDouble = celsiusDouble * 9/5 + 32;
 		
-		System.out.println(celsiusFloat + " Grad Celsius entspricht: " + fahrenheitFloat + " Fahrenheit.");
-		System.out.println(celsiusDouble + " Grad Celsius entspricht: " + fahrenheitDouble + " Fahrenheit.");
+		//System.out.println(celsiusFloat + " Grad Celsius entspricht: " + fahrenheitFloat + " Fahrenheit.");
+		//System.out.println(celsiusDouble + " Grad Celsius entspricht: " + fahrenheitDouble + " Fahrenheit.");
 		
 	} 
 
